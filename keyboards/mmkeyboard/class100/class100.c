@@ -41,10 +41,9 @@ led_config_t g_led_config = { {
 // ===== 开机初始化函数 =====
 void keyboard_post_init_user(void) {
 
-
     audio_off();
-   // clicky_disable();
-    //haptic_disable();
+    // clicky_disable();
+    // haptic_disable();
 
     #ifdef RGB_MATRIX_ENABLE
     // 先确保RGB矩阵启用（会从EEPROM自动加载用户设置）
@@ -56,7 +55,7 @@ void keyboard_post_init_user(void) {
     saved_sat = rgb_matrix_get_sat();
     saved_val = rgb_matrix_get_val();
     saved_speed = rgb_matrix_get_speed();
-    
+
     // 如果亮度为0（可能是首次启动，EEPROM未初始化），使用默认值
     if (saved_val == 0) {
         saved_val = RGB_MATRIX_DEFAULT_VAL;  // 使用config.h中定义的默认亮度
