@@ -26,8 +26,6 @@
     "debounce": 50,
 
     "features": {
-        "via": true,
-        "vial": true,
         "vialrgb": true,
         "velocikey": true,
         "rgb_matrix": true,
@@ -41,10 +39,6 @@
         "backlight": false,
         "audio": true,
         "haptic": true,
-        "rgblight": false,
-        "oled":  false,
-        "sleep_led": false,
-        "bluetooth": false,
         "unicode": false,
         "combo": false
     },
